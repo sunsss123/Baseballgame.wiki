@@ -1,2 +1,2 @@
-프로젝트 바로가기
-[[numberbaseballgame]]
+위키문서
+[[Home]]
