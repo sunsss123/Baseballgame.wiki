@@ -23,4 +23,4 @@
 # 문서링크
 [개선한 프로젝트](https://github.com/sunsss123/Baseballgame/blob/master/numberbaseballgame.py)   
 [참고한 오픈소스](https://github.com/neilynayoung/baseballgame_python/blob/master/baseballgame_2.py)
-[위키 코드해석](https://github.com/sunsss123/Baseballgame/wiki/미생성)
+[위키 코드해석](https://github.com/sunsss123/Baseballgame/wiki/%EC%BD%94%EB%93%9C)
