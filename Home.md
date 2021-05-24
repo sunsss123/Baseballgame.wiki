@@ -21,5 +21,5 @@
 먼저 3점을 받는 플레이어가 승리하게되며 실행이 종료됨
 
 # 문서링크
-[numberbaseballgame](https://github.com/sunsss123/Baseballgame/blob/master/numberbaseballgame.py)   
+[개선한 프로젝트](https://github.com/sunsss123/Baseballgame/blob/master/numberbaseballgame.py)   
 [참고한 오픈소스](https://github.com/neilynayoung/baseballgame_python/blob/master/baseballgame_2.py)
